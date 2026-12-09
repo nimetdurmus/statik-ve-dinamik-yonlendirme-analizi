@@ -1,0 +1,27 @@
+show running-config
+Building configuration...
+
+Current configuration:
+!
+[?1h=frr version 10.3
+frr defaults traditional
+hostname R2
+log syslog informational
+service integrated-vtysh-config
+!
+ip route 192.168.1.0/24 10.0.12.1
+!
+interface eth0
+ ip address 192.168.2.1/24
+exit
+!
+interface eth1
+ ip address 10.0.12.2/30
+exit
+!
+interface eth2
+ ip address 10.0.23.2/30
+exit
+!
+[K[?1l>end
+R2# 

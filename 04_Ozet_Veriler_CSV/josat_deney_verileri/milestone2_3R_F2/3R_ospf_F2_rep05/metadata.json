@@ -1,0 +1,31 @@
+{
+  "run_id": "3R_ospf_F2_rep05",
+  "topology": "3R",
+  "protocol": "ospf",
+  "failure_type": "F2",
+  "repeat": 5,
+  "pre_window_s": 30.0,
+  "post_window_s": 240.0,
+  "phase_jitter_s": 7.15,
+  "ping_start_epoch": 1796744527.3325598,
+  "fault_info": {
+    "failure_type": "F2",
+    "R1": {
+      "start_epoch": 1796744558.8541443,
+      "end_epoch": 1796744559.9382863
+    },
+    "fault_epoch": 1796744558.8541443,
+    "fault_iso": "2026-12-08T15:42:38.854144+00:00",
+    "r1_eth1_after_fault": "Interface eth1 is down",
+    "r2_eth1_after_fault": "Interface eth1 is up, line protocol is up"
+  },
+  "fib_change_epoch": 1796744561.9882448,
+  "fib_convergence_s": 3.1341,
+  "fib_route_sample": "show ip route 192.168.2.0/24\r\n\u001b[?1h\u001b=\rRouting entry for 192.168.2.0/24\r\n  Known via \"ospf\", distance 110, metric 30, best\r\n  Last update 00:00:03 ago\r\n  * 10.0.13.2, via eth2, weight 1\r\n\r\n\r\u001b[K\u001b[?1l\u001b>R1#",
+  "captures": {
+    "PC1_R1": "3R_ospf_F2_rep05_PC1_R1.pcap",
+    "R1_R2": "3R_ospf_F2_rep05_R1_R2.pcap",
+    "R1_R3": "3R_ospf_F2_rep05_R1_R3.pcap",
+    "R3_R2": "3R_ospf_F2_rep05_R3_R2.pcap"
+  }
+}

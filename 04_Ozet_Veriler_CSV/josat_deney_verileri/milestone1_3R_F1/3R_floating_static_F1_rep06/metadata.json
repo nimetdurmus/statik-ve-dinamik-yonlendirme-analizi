@@ -1,0 +1,32 @@
+{
+  "run_id": "3R_floating_static_F1_rep06",
+  "topology": "3R",
+  "protocol": "floating_static",
+  "failure_type": "F1",
+  "repeat": 6,
+  "pre_window_s": 30.0,
+  "post_window_s": 60.0,
+  "phase_jitter_s": 14.71,
+  "ping_start_epoch": 1796668262.0760808,
+  "fault_info": {
+    "R1": {
+      "start_epoch": 1796668292.488458,
+      "end_epoch": 1796668293.5725737
+    },
+    "R2": {
+      "start_epoch": 1796668292.4888458,
+      "end_epoch": 1796668293.572663
+    },
+    "fault_epoch": 1796668292.487505,
+    "fault_iso": "2026-12-07T18:31:32.487505+00:00"
+  },
+  "fib_change_epoch": 1796668293.5729628,
+  "fib_convergence_s": 1.0855,
+  "fib_route_sample": "show ip route 192.168.2.0/24\r\n\u001b[?1h\u001b=\rRouting entry for 192.168.2.0/24\r\n  Known via \"static\", distance 200, metric 0, best\r\n  Last update 00:00:54 ago\r\n  * 10.0.13.2, via eth2, weight 1\r\n\r\n\r\u001b[K\u001b[?1l\u001b>R1#",
+  "captures": {
+    "PC1_R1": "3R_floating_static_F1_rep06_PC1_R1.pcap",
+    "R1_R2": "3R_floating_static_F1_rep06_R1_R2.pcap",
+    "R1_R3": "3R_floating_static_F1_rep06_R1_R3.pcap",
+    "R3_R2": "3R_floating_static_F1_rep06_R3_R2.pcap"
+  }
+}

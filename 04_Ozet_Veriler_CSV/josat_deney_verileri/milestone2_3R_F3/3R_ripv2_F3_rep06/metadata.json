@@ -1,0 +1,28 @@
+{
+  "run_id": "3R_ripv2_F3_rep06",
+  "topology": "3R",
+  "protocol": "ripv2",
+  "failure_type": "F3",
+  "repeat": 6,
+  "pre_window_s": 30.0,
+  "post_window_s": 240.0,
+  "phase_jitter_s": 12.86,
+  "ping_start_epoch": 1796761354.97515,
+  "fault_info": {
+    "failure_type": "F3",
+    "filter_end_epoch": 1796761385.4623535,
+    "fault_epoch": 1796761385.4032052,
+    "fault_iso": "2026-12-08T20:23:05.403205+00:00",
+    "r1_eth1_after_fault": "Interface eth1 is up, line protocol is up",
+    "r2_eth1_after_fault": "Interface eth1 is up, line protocol is up"
+  },
+  "fib_change_epoch": 1796761570.8549914,
+  "fib_convergence_s": 185.4518,
+  "fib_route_sample": "show ip route 192.168.2.0/24\r\n\u001b[?1h\u001b=\rRouting entry for 192.168.2.0/24\r\n  Known via \"rip\", distance 120, metric 3, best\r\n  Last update 00:00:01 ago\r\n  * 10.0.13.2, via eth2, weight 1\r\n\r\n\r\u001b[K\u001b[?1l\u001b>R1#",
+  "captures": {
+    "PC1_R1": "3R_ripv2_F3_rep06_PC1_R1.pcap",
+    "R1_R2": "3R_ripv2_F3_rep06_R1_R2.pcap",
+    "R1_R3": "3R_ripv2_F3_rep06_R1_R3.pcap",
+    "R3_R2": "3R_ripv2_F3_rep06_R3_R2.pcap"
+  }
+}

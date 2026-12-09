@@ -1,0 +1,481 @@
+run_id,failure_type,protocol,repeat,link,filename,status,note
+3R_floating_static_F1_rep01,F1,floating_static,1,PC1_R1,3R_floating_static_F1_rep01_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep01,F1,floating_static,1,R1_R2,3R_floating_static_F1_rep01_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep01,F1,floating_static,1,R1_R3,3R_floating_static_F1_rep01_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep01,F1,floating_static,1,R3_R2,3R_floating_static_F1_rep01_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep02,F1,floating_static,2,PC1_R1,3R_floating_static_F1_rep02_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep02,F1,floating_static,2,R1_R2,3R_floating_static_F1_rep02_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep02,F1,floating_static,2,R1_R3,3R_floating_static_F1_rep02_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep02,F1,floating_static,2,R3_R2,3R_floating_static_F1_rep02_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep03,F1,floating_static,3,PC1_R1,3R_floating_static_F1_rep03_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep03,F1,floating_static,3,R1_R2,3R_floating_static_F1_rep03_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep03,F1,floating_static,3,R1_R3,3R_floating_static_F1_rep03_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep03,F1,floating_static,3,R3_R2,3R_floating_static_F1_rep03_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep04,F1,floating_static,4,PC1_R1,3R_floating_static_F1_rep04_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep04,F1,floating_static,4,R1_R2,3R_floating_static_F1_rep04_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep04,F1,floating_static,4,R1_R3,3R_floating_static_F1_rep04_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep04,F1,floating_static,4,R3_R2,3R_floating_static_F1_rep04_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep05,F1,floating_static,5,PC1_R1,3R_floating_static_F1_rep05_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep05,F1,floating_static,5,R1_R2,3R_floating_static_F1_rep05_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep05,F1,floating_static,5,R1_R3,3R_floating_static_F1_rep05_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep05,F1,floating_static,5,R3_R2,3R_floating_static_F1_rep05_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep06,F1,floating_static,6,PC1_R1,3R_floating_static_F1_rep06_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep06,F1,floating_static,6,R1_R2,3R_floating_static_F1_rep06_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep06,F1,floating_static,6,R1_R3,3R_floating_static_F1_rep06_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep06,F1,floating_static,6,R3_R2,3R_floating_static_F1_rep06_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep07,F1,floating_static,7,PC1_R1,3R_floating_static_F1_rep07_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep07,F1,floating_static,7,R1_R2,3R_floating_static_F1_rep07_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep07,F1,floating_static,7,R1_R3,3R_floating_static_F1_rep07_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep07,F1,floating_static,7,R3_R2,3R_floating_static_F1_rep07_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep08,F1,floating_static,8,PC1_R1,3R_floating_static_F1_rep08_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep08,F1,floating_static,8,R1_R2,3R_floating_static_F1_rep08_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep08,F1,floating_static,8,R1_R3,3R_floating_static_F1_rep08_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep08,F1,floating_static,8,R3_R2,3R_floating_static_F1_rep08_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep09,F1,floating_static,9,PC1_R1,3R_floating_static_F1_rep09_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep09,F1,floating_static,9,R1_R2,3R_floating_static_F1_rep09_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep09,F1,floating_static,9,R1_R3,3R_floating_static_F1_rep09_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep09,F1,floating_static,9,R3_R2,3R_floating_static_F1_rep09_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep10,F1,floating_static,10,PC1_R1,3R_floating_static_F1_rep10_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep10,F1,floating_static,10,R1_R2,3R_floating_static_F1_rep10_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep10,F1,floating_static,10,R1_R3,3R_floating_static_F1_rep10_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F1_rep10,F1,floating_static,10,R3_R2,3R_floating_static_F1_rep10_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep01,F1,ospf,1,PC1_R1,3R_ospf_F1_rep01_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep01,F1,ospf,1,R1_R2,3R_ospf_F1_rep01_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep01,F1,ospf,1,R1_R3,3R_ospf_F1_rep01_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep01,F1,ospf,1,R3_R2,3R_ospf_F1_rep01_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep02,F1,ospf,2,PC1_R1,3R_ospf_F1_rep02_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep02,F1,ospf,2,R1_R2,3R_ospf_F1_rep02_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep02,F1,ospf,2,R1_R3,3R_ospf_F1_rep02_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep02,F1,ospf,2,R3_R2,3R_ospf_F1_rep02_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep03,F1,ospf,3,PC1_R1,3R_ospf_F1_rep03_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep03,F1,ospf,3,R1_R2,3R_ospf_F1_rep03_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep03,F1,ospf,3,R1_R3,3R_ospf_F1_rep03_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep03,F1,ospf,3,R3_R2,3R_ospf_F1_rep03_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep04,F1,ospf,4,PC1_R1,3R_ospf_F1_rep04_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep04,F1,ospf,4,R1_R2,3R_ospf_F1_rep04_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep04,F1,ospf,4,R1_R3,3R_ospf_F1_rep04_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep04,F1,ospf,4,R3_R2,3R_ospf_F1_rep04_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep05,F1,ospf,5,PC1_R1,3R_ospf_F1_rep05_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep05,F1,ospf,5,R1_R2,3R_ospf_F1_rep05_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep05,F1,ospf,5,R1_R3,3R_ospf_F1_rep05_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep05,F1,ospf,5,R3_R2,3R_ospf_F1_rep05_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep06,F1,ospf,6,PC1_R1,3R_ospf_F1_rep06_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep06,F1,ospf,6,R1_R2,3R_ospf_F1_rep06_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep06,F1,ospf,6,R1_R3,3R_ospf_F1_rep06_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep06,F1,ospf,6,R3_R2,3R_ospf_F1_rep06_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep07,F1,ospf,7,PC1_R1,3R_ospf_F1_rep07_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep07,F1,ospf,7,R1_R2,3R_ospf_F1_rep07_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep07,F1,ospf,7,R1_R3,3R_ospf_F1_rep07_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep07,F1,ospf,7,R3_R2,3R_ospf_F1_rep07_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep08,F1,ospf,8,PC1_R1,3R_ospf_F1_rep08_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep08,F1,ospf,8,R1_R2,3R_ospf_F1_rep08_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep08,F1,ospf,8,R1_R3,3R_ospf_F1_rep08_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep08,F1,ospf,8,R3_R2,3R_ospf_F1_rep08_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep09,F1,ospf,9,PC1_R1,3R_ospf_F1_rep09_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep09,F1,ospf,9,R1_R2,3R_ospf_F1_rep09_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep09,F1,ospf,9,R1_R3,3R_ospf_F1_rep09_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep09,F1,ospf,9,R3_R2,3R_ospf_F1_rep09_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep10,F1,ospf,10,PC1_R1,3R_ospf_F1_rep10_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep10,F1,ospf,10,R1_R2,3R_ospf_F1_rep10_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep10,F1,ospf,10,R1_R3,3R_ospf_F1_rep10_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F1_rep10,F1,ospf,10,R3_R2,3R_ospf_F1_rep10_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep01,F1,ripv2,1,PC1_R1,3R_ripv2_F1_rep01_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep01,F1,ripv2,1,R1_R2,3R_ripv2_F1_rep01_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep01,F1,ripv2,1,R1_R3,3R_ripv2_F1_rep01_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep01,F1,ripv2,1,R3_R2,3R_ripv2_F1_rep01_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep02,F1,ripv2,2,PC1_R1,3R_ripv2_F1_rep02_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep02,F1,ripv2,2,R1_R2,3R_ripv2_F1_rep02_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep02,F1,ripv2,2,R1_R3,3R_ripv2_F1_rep02_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep02,F1,ripv2,2,R3_R2,3R_ripv2_F1_rep02_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep03,F1,ripv2,3,PC1_R1,3R_ripv2_F1_rep03_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep03,F1,ripv2,3,R1_R2,3R_ripv2_F1_rep03_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep03,F1,ripv2,3,R1_R3,3R_ripv2_F1_rep03_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep03,F1,ripv2,3,R3_R2,3R_ripv2_F1_rep03_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep04,F1,ripv2,4,PC1_R1,3R_ripv2_F1_rep04_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep04,F1,ripv2,4,R1_R2,3R_ripv2_F1_rep04_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep04,F1,ripv2,4,R1_R3,3R_ripv2_F1_rep04_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep04,F1,ripv2,4,R3_R2,3R_ripv2_F1_rep04_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep05,F1,ripv2,5,PC1_R1,3R_ripv2_F1_rep05_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep05,F1,ripv2,5,R1_R2,3R_ripv2_F1_rep05_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep05,F1,ripv2,5,R1_R3,3R_ripv2_F1_rep05_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep05,F1,ripv2,5,R3_R2,3R_ripv2_F1_rep05_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep06,F1,ripv2,6,PC1_R1,3R_ripv2_F1_rep06_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep06,F1,ripv2,6,R1_R2,3R_ripv2_F1_rep06_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep06,F1,ripv2,6,R1_R3,3R_ripv2_F1_rep06_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep06,F1,ripv2,6,R3_R2,3R_ripv2_F1_rep06_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep07,F1,ripv2,7,PC1_R1,3R_ripv2_F1_rep07_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep07,F1,ripv2,7,R1_R2,3R_ripv2_F1_rep07_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep07,F1,ripv2,7,R1_R3,3R_ripv2_F1_rep07_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep07,F1,ripv2,7,R3_R2,3R_ripv2_F1_rep07_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep08,F1,ripv2,8,PC1_R1,3R_ripv2_F1_rep08_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep08,F1,ripv2,8,R1_R2,3R_ripv2_F1_rep08_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep08,F1,ripv2,8,R1_R3,3R_ripv2_F1_rep08_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep08,F1,ripv2,8,R3_R2,3R_ripv2_F1_rep08_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep09,F1,ripv2,9,PC1_R1,3R_ripv2_F1_rep09_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep09,F1,ripv2,9,R1_R2,3R_ripv2_F1_rep09_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep09,F1,ripv2,9,R1_R3,3R_ripv2_F1_rep09_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep09,F1,ripv2,9,R3_R2,3R_ripv2_F1_rep09_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep10,F1,ripv2,10,PC1_R1,3R_ripv2_F1_rep10_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep10,F1,ripv2,10,R1_R2,3R_ripv2_F1_rep10_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep10,F1,ripv2,10,R1_R3,3R_ripv2_F1_rep10_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F1_rep10,F1,ripv2,10,R3_R2,3R_ripv2_F1_rep10_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F1_rep01,F1,static,1,PC1_R1,3R_static_F1_rep01_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F1_rep01,F1,static,1,R1_R2,3R_static_F1_rep01_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F1_rep01,F1,static,1,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F1_rep01,F1,static,1,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F1_rep02,F1,static,2,PC1_R1,3R_static_F1_rep02_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F1_rep02,F1,static,2,R1_R2,3R_static_F1_rep02_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F1_rep02,F1,static,2,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F1_rep02,F1,static,2,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F1_rep03,F1,static,3,PC1_R1,3R_static_F1_rep03_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F1_rep03,F1,static,3,R1_R2,3R_static_F1_rep03_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F1_rep03,F1,static,3,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F1_rep03,F1,static,3,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F1_rep04,F1,static,4,PC1_R1,3R_static_F1_rep04_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F1_rep04,F1,static,4,R1_R2,3R_static_F1_rep04_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F1_rep04,F1,static,4,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F1_rep04,F1,static,4,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F1_rep05,F1,static,5,PC1_R1,3R_static_F1_rep05_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F1_rep05,F1,static,5,R1_R2,3R_static_F1_rep05_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F1_rep05,F1,static,5,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F1_rep05,F1,static,5,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F1_rep06,F1,static,6,PC1_R1,3R_static_F1_rep06_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F1_rep06,F1,static,6,R1_R2,3R_static_F1_rep06_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F1_rep06,F1,static,6,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F1_rep06,F1,static,6,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F1_rep07,F1,static,7,PC1_R1,3R_static_F1_rep07_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F1_rep07,F1,static,7,R1_R2,3R_static_F1_rep07_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F1_rep07,F1,static,7,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F1_rep07,F1,static,7,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F1_rep08,F1,static,8,PC1_R1,3R_static_F1_rep08_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F1_rep08,F1,static,8,R1_R2,3R_static_F1_rep08_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F1_rep08,F1,static,8,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F1_rep08,F1,static,8,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F1_rep09,F1,static,9,PC1_R1,3R_static_F1_rep09_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F1_rep09,F1,static,9,R1_R2,3R_static_F1_rep09_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F1_rep09,F1,static,9,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F1_rep09,F1,static,9,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F1_rep10,F1,static,10,PC1_R1,3R_static_F1_rep10_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F1_rep10,F1,static,10,R1_R2,3R_static_F1_rep10_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F1_rep10,F1,static,10,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F1_rep10,F1,static,10,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_floating_static_F2_rep01,F2,floating_static,1,PC1_R1,3R_floating_static_F2_rep01_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep01,F2,floating_static,1,R1_R2,3R_floating_static_F2_rep01_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep01,F2,floating_static,1,R1_R3,3R_floating_static_F2_rep01_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep01,F2,floating_static,1,R3_R2,3R_floating_static_F2_rep01_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep02,F2,floating_static,2,PC1_R1,3R_floating_static_F2_rep02_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep02,F2,floating_static,2,R1_R2,3R_floating_static_F2_rep02_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep02,F2,floating_static,2,R1_R3,3R_floating_static_F2_rep02_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep02,F2,floating_static,2,R3_R2,3R_floating_static_F2_rep02_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep03,F2,floating_static,3,PC1_R1,3R_floating_static_F2_rep03_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep03,F2,floating_static,3,R1_R2,3R_floating_static_F2_rep03_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep03,F2,floating_static,3,R1_R3,3R_floating_static_F2_rep03_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep03,F2,floating_static,3,R3_R2,3R_floating_static_F2_rep03_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep04,F2,floating_static,4,PC1_R1,3R_floating_static_F2_rep04_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep04,F2,floating_static,4,R1_R2,3R_floating_static_F2_rep04_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep04,F2,floating_static,4,R1_R3,3R_floating_static_F2_rep04_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep04,F2,floating_static,4,R3_R2,3R_floating_static_F2_rep04_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep05,F2,floating_static,5,PC1_R1,3R_floating_static_F2_rep05_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep05,F2,floating_static,5,R1_R2,3R_floating_static_F2_rep05_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep05,F2,floating_static,5,R1_R3,3R_floating_static_F2_rep05_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep05,F2,floating_static,5,R3_R2,3R_floating_static_F2_rep05_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep06,F2,floating_static,6,PC1_R1,3R_floating_static_F2_rep06_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep06,F2,floating_static,6,R1_R2,3R_floating_static_F2_rep06_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep06,F2,floating_static,6,R1_R3,3R_floating_static_F2_rep06_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep06,F2,floating_static,6,R3_R2,3R_floating_static_F2_rep06_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep07,F2,floating_static,7,PC1_R1,3R_floating_static_F2_rep07_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep07,F2,floating_static,7,R1_R2,3R_floating_static_F2_rep07_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep07,F2,floating_static,7,R1_R3,3R_floating_static_F2_rep07_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep07,F2,floating_static,7,R3_R2,3R_floating_static_F2_rep07_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep08,F2,floating_static,8,PC1_R1,3R_floating_static_F2_rep08_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep08,F2,floating_static,8,R1_R2,3R_floating_static_F2_rep08_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep08,F2,floating_static,8,R1_R3,3R_floating_static_F2_rep08_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep08,F2,floating_static,8,R3_R2,3R_floating_static_F2_rep08_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep09,F2,floating_static,9,PC1_R1,3R_floating_static_F2_rep09_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep09,F2,floating_static,9,R1_R2,3R_floating_static_F2_rep09_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep09,F2,floating_static,9,R1_R3,3R_floating_static_F2_rep09_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep09,F2,floating_static,9,R3_R2,3R_floating_static_F2_rep09_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep10,F2,floating_static,10,PC1_R1,3R_floating_static_F2_rep10_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep10,F2,floating_static,10,R1_R2,3R_floating_static_F2_rep10_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep10,F2,floating_static,10,R1_R3,3R_floating_static_F2_rep10_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F2_rep10,F2,floating_static,10,R3_R2,3R_floating_static_F2_rep10_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep01,F2,ospf,1,PC1_R1,3R_ospf_F2_rep01_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep01,F2,ospf,1,R1_R2,3R_ospf_F2_rep01_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep01,F2,ospf,1,R1_R3,3R_ospf_F2_rep01_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep01,F2,ospf,1,R3_R2,3R_ospf_F2_rep01_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep02,F2,ospf,2,PC1_R1,3R_ospf_F2_rep02_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep02,F2,ospf,2,R1_R2,3R_ospf_F2_rep02_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep02,F2,ospf,2,R1_R3,3R_ospf_F2_rep02_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep02,F2,ospf,2,R3_R2,3R_ospf_F2_rep02_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep03,F2,ospf,3,PC1_R1,3R_ospf_F2_rep03_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep03,F2,ospf,3,R1_R2,3R_ospf_F2_rep03_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep03,F2,ospf,3,R1_R3,3R_ospf_F2_rep03_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep03,F2,ospf,3,R3_R2,3R_ospf_F2_rep03_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep04,F2,ospf,4,PC1_R1,3R_ospf_F2_rep04_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep04,F2,ospf,4,R1_R2,3R_ospf_F2_rep04_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep04,F2,ospf,4,R1_R3,3R_ospf_F2_rep04_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep04,F2,ospf,4,R3_R2,3R_ospf_F2_rep04_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep05,F2,ospf,5,PC1_R1,3R_ospf_F2_rep05_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep05,F2,ospf,5,R1_R2,3R_ospf_F2_rep05_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep05,F2,ospf,5,R1_R3,3R_ospf_F2_rep05_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep05,F2,ospf,5,R3_R2,3R_ospf_F2_rep05_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep06,F2,ospf,6,PC1_R1,3R_ospf_F2_rep06_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep06,F2,ospf,6,R1_R2,3R_ospf_F2_rep06_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep06,F2,ospf,6,R1_R3,3R_ospf_F2_rep06_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep06,F2,ospf,6,R3_R2,3R_ospf_F2_rep06_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep07,F2,ospf,7,PC1_R1,3R_ospf_F2_rep07_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep07,F2,ospf,7,R1_R2,3R_ospf_F2_rep07_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep07,F2,ospf,7,R1_R3,3R_ospf_F2_rep07_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep07,F2,ospf,7,R3_R2,3R_ospf_F2_rep07_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep08,F2,ospf,8,PC1_R1,3R_ospf_F2_rep08_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep08,F2,ospf,8,R1_R2,3R_ospf_F2_rep08_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep08,F2,ospf,8,R1_R3,3R_ospf_F2_rep08_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep08,F2,ospf,8,R3_R2,3R_ospf_F2_rep08_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep09,F2,ospf,9,PC1_R1,3R_ospf_F2_rep09_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep09,F2,ospf,9,R1_R2,3R_ospf_F2_rep09_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep09,F2,ospf,9,R1_R3,3R_ospf_F2_rep09_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep09,F2,ospf,9,R3_R2,3R_ospf_F2_rep09_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep10,F2,ospf,10,PC1_R1,3R_ospf_F2_rep10_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep10,F2,ospf,10,R1_R2,3R_ospf_F2_rep10_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep10,F2,ospf,10,R1_R3,3R_ospf_F2_rep10_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F2_rep10,F2,ospf,10,R3_R2,3R_ospf_F2_rep10_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep01,F2,ripv2,1,PC1_R1,3R_ripv2_F2_rep01_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep01,F2,ripv2,1,R1_R2,3R_ripv2_F2_rep01_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep01,F2,ripv2,1,R1_R3,3R_ripv2_F2_rep01_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep01,F2,ripv2,1,R3_R2,3R_ripv2_F2_rep01_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep02,F2,ripv2,2,PC1_R1,3R_ripv2_F2_rep02_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep02,F2,ripv2,2,R1_R2,3R_ripv2_F2_rep02_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep02,F2,ripv2,2,R1_R3,3R_ripv2_F2_rep02_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep02,F2,ripv2,2,R3_R2,3R_ripv2_F2_rep02_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep03,F2,ripv2,3,PC1_R1,3R_ripv2_F2_rep03_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep03,F2,ripv2,3,R1_R2,3R_ripv2_F2_rep03_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep03,F2,ripv2,3,R1_R3,3R_ripv2_F2_rep03_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep03,F2,ripv2,3,R3_R2,3R_ripv2_F2_rep03_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep04,F2,ripv2,4,PC1_R1,3R_ripv2_F2_rep04_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep04,F2,ripv2,4,R1_R2,3R_ripv2_F2_rep04_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep04,F2,ripv2,4,R1_R3,3R_ripv2_F2_rep04_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep04,F2,ripv2,4,R3_R2,3R_ripv2_F2_rep04_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep05,F2,ripv2,5,PC1_R1,3R_ripv2_F2_rep05_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep05,F2,ripv2,5,R1_R2,3R_ripv2_F2_rep05_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep05,F2,ripv2,5,R1_R3,3R_ripv2_F2_rep05_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep05,F2,ripv2,5,R3_R2,3R_ripv2_F2_rep05_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep06,F2,ripv2,6,PC1_R1,3R_ripv2_F2_rep06_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep06,F2,ripv2,6,R1_R2,3R_ripv2_F2_rep06_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep06,F2,ripv2,6,R1_R3,3R_ripv2_F2_rep06_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep06,F2,ripv2,6,R3_R2,3R_ripv2_F2_rep06_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep07,F2,ripv2,7,PC1_R1,3R_ripv2_F2_rep07_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep07,F2,ripv2,7,R1_R2,3R_ripv2_F2_rep07_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep07,F2,ripv2,7,R1_R3,3R_ripv2_F2_rep07_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep07,F2,ripv2,7,R3_R2,3R_ripv2_F2_rep07_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep08,F2,ripv2,8,PC1_R1,3R_ripv2_F2_rep08_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep08,F2,ripv2,8,R1_R2,3R_ripv2_F2_rep08_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep08,F2,ripv2,8,R1_R3,3R_ripv2_F2_rep08_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep08,F2,ripv2,8,R3_R2,3R_ripv2_F2_rep08_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep09,F2,ripv2,9,PC1_R1,3R_ripv2_F2_rep09_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep09,F2,ripv2,9,R1_R2,3R_ripv2_F2_rep09_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep09,F2,ripv2,9,R1_R3,3R_ripv2_F2_rep09_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep09,F2,ripv2,9,R3_R2,3R_ripv2_F2_rep09_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep10,F2,ripv2,10,PC1_R1,3R_ripv2_F2_rep10_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep10,F2,ripv2,10,R1_R2,3R_ripv2_F2_rep10_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep10,F2,ripv2,10,R1_R3,3R_ripv2_F2_rep10_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F2_rep10,F2,ripv2,10,R3_R2,3R_ripv2_F2_rep10_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F2_rep01,F2,static,1,PC1_R1,3R_static_F2_rep01_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F2_rep01,F2,static,1,R1_R2,3R_static_F2_rep01_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F2_rep01,F2,static,1,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F2_rep01,F2,static,1,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F2_rep02,F2,static,2,PC1_R1,3R_static_F2_rep02_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F2_rep02,F2,static,2,R1_R2,3R_static_F2_rep02_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F2_rep02,F2,static,2,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F2_rep02,F2,static,2,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F2_rep03,F2,static,3,PC1_R1,3R_static_F2_rep03_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F2_rep03,F2,static,3,R1_R2,3R_static_F2_rep03_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F2_rep03,F2,static,3,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F2_rep03,F2,static,3,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F2_rep04,F2,static,4,PC1_R1,3R_static_F2_rep04_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F2_rep04,F2,static,4,R1_R2,3R_static_F2_rep04_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F2_rep04,F2,static,4,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F2_rep04,F2,static,4,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F2_rep05,F2,static,5,PC1_R1,3R_static_F2_rep05_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F2_rep05,F2,static,5,R1_R2,3R_static_F2_rep05_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F2_rep05,F2,static,5,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F2_rep05,F2,static,5,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F2_rep06,F2,static,6,PC1_R1,3R_static_F2_rep06_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F2_rep06,F2,static,6,R1_R2,3R_static_F2_rep06_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F2_rep06,F2,static,6,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F2_rep06,F2,static,6,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F2_rep07,F2,static,7,PC1_R1,3R_static_F2_rep07_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F2_rep07,F2,static,7,R1_R2,3R_static_F2_rep07_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F2_rep07,F2,static,7,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F2_rep07,F2,static,7,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F2_rep08,F2,static,8,PC1_R1,3R_static_F2_rep08_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F2_rep08,F2,static,8,R1_R2,3R_static_F2_rep08_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F2_rep08,F2,static,8,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F2_rep08,F2,static,8,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F2_rep09,F2,static,9,PC1_R1,3R_static_F2_rep09_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F2_rep09,F2,static,9,R1_R2,3R_static_F2_rep09_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F2_rep09,F2,static,9,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F2_rep09,F2,static,9,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F2_rep10,F2,static,10,PC1_R1,3R_static_F2_rep10_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F2_rep10,F2,static,10,R1_R2,3R_static_F2_rep10_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F2_rep10,F2,static,10,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F2_rep10,F2,static,10,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_floating_static_F3_rep01,F3,floating_static,1,PC1_R1,3R_floating_static_F3_rep01_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F3_rep01,F3,floating_static,1,R1_R2,3R_floating_static_F3_rep01_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F3_rep01,F3,floating_static,1,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_floating_static_F3_rep01,F3,floating_static,1,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_floating_static_F3_rep02,F3,floating_static,2,PC1_R1,3R_floating_static_F3_rep02_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F3_rep02,F3,floating_static,2,R1_R2,3R_floating_static_F3_rep02_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F3_rep02,F3,floating_static,2,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_floating_static_F3_rep02,F3,floating_static,2,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_floating_static_F3_rep03,F3,floating_static,3,PC1_R1,3R_floating_static_F3_rep03_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F3_rep03,F3,floating_static,3,R1_R2,3R_floating_static_F3_rep03_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F3_rep03,F3,floating_static,3,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_floating_static_F3_rep03,F3,floating_static,3,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_floating_static_F3_rep04,F3,floating_static,4,PC1_R1,3R_floating_static_F3_rep04_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F3_rep04,F3,floating_static,4,R1_R2,3R_floating_static_F3_rep04_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F3_rep04,F3,floating_static,4,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_floating_static_F3_rep04,F3,floating_static,4,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_floating_static_F3_rep05,F3,floating_static,5,PC1_R1,3R_floating_static_F3_rep05_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F3_rep05,F3,floating_static,5,R1_R2,3R_floating_static_F3_rep05_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F3_rep05,F3,floating_static,5,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_floating_static_F3_rep05,F3,floating_static,5,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_floating_static_F3_rep06,F3,floating_static,6,PC1_R1,3R_floating_static_F3_rep06_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F3_rep06,F3,floating_static,6,R1_R2,3R_floating_static_F3_rep06_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F3_rep06,F3,floating_static,6,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_floating_static_F3_rep06,F3,floating_static,6,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_floating_static_F3_rep07,F3,floating_static,7,PC1_R1,3R_floating_static_F3_rep07_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F3_rep07,F3,floating_static,7,R1_R2,3R_floating_static_F3_rep07_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F3_rep07,F3,floating_static,7,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_floating_static_F3_rep07,F3,floating_static,7,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_floating_static_F3_rep08,F3,floating_static,8,PC1_R1,3R_floating_static_F3_rep08_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F3_rep08,F3,floating_static,8,R1_R2,3R_floating_static_F3_rep08_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F3_rep08,F3,floating_static,8,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_floating_static_F3_rep08,F3,floating_static,8,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_floating_static_F3_rep09,F3,floating_static,9,PC1_R1,3R_floating_static_F3_rep09_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F3_rep09,F3,floating_static,9,R1_R2,3R_floating_static_F3_rep09_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F3_rep09,F3,floating_static,9,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_floating_static_F3_rep09,F3,floating_static,9,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_floating_static_F3_rep10,F3,floating_static,10,PC1_R1,3R_floating_static_F3_rep10_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F3_rep10,F3,floating_static,10,R1_R2,3R_floating_static_F3_rep10_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_floating_static_F3_rep10,F3,floating_static,10,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_floating_static_F3_rep10,F3,floating_static,10,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_ospf_F3_rep01,F3,ospf,1,PC1_R1,3R_ospf_F3_rep01_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep01,F3,ospf,1,R1_R2,3R_ospf_F3_rep01_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep01,F3,ospf,1,R1_R3,3R_ospf_F3_rep01_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep01,F3,ospf,1,R3_R2,3R_ospf_F3_rep01_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep02,F3,ospf,2,PC1_R1,3R_ospf_F3_rep02_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep02,F3,ospf,2,R1_R2,3R_ospf_F3_rep02_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep02,F3,ospf,2,R1_R3,3R_ospf_F3_rep02_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep02,F3,ospf,2,R3_R2,3R_ospf_F3_rep02_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep03,F3,ospf,3,PC1_R1,3R_ospf_F3_rep03_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep03,F3,ospf,3,R1_R2,3R_ospf_F3_rep03_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep03,F3,ospf,3,R1_R3,3R_ospf_F3_rep03_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep03,F3,ospf,3,R3_R2,3R_ospf_F3_rep03_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep04,F3,ospf,4,PC1_R1,3R_ospf_F3_rep04_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep04,F3,ospf,4,R1_R2,3R_ospf_F3_rep04_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep04,F3,ospf,4,R1_R3,3R_ospf_F3_rep04_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep04,F3,ospf,4,R3_R2,3R_ospf_F3_rep04_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep05,F3,ospf,5,PC1_R1,3R_ospf_F3_rep05_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep05,F3,ospf,5,R1_R2,3R_ospf_F3_rep05_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep05,F3,ospf,5,R1_R3,3R_ospf_F3_rep05_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep05,F3,ospf,5,R3_R2,3R_ospf_F3_rep05_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep06,F3,ospf,6,PC1_R1,3R_ospf_F3_rep06_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep06,F3,ospf,6,R1_R2,3R_ospf_F3_rep06_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep06,F3,ospf,6,R1_R3,3R_ospf_F3_rep06_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep06,F3,ospf,6,R3_R2,3R_ospf_F3_rep06_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep07,F3,ospf,7,PC1_R1,3R_ospf_F3_rep07_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep07,F3,ospf,7,R1_R2,3R_ospf_F3_rep07_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep07,F3,ospf,7,R1_R3,3R_ospf_F3_rep07_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep07,F3,ospf,7,R3_R2,3R_ospf_F3_rep07_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep08,F3,ospf,8,PC1_R1,3R_ospf_F3_rep08_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep08,F3,ospf,8,R1_R2,3R_ospf_F3_rep08_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep08,F3,ospf,8,R1_R3,3R_ospf_F3_rep08_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep08,F3,ospf,8,R3_R2,3R_ospf_F3_rep08_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep09,F3,ospf,9,PC1_R1,3R_ospf_F3_rep09_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep09,F3,ospf,9,R1_R2,3R_ospf_F3_rep09_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep09,F3,ospf,9,R1_R3,3R_ospf_F3_rep09_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep09,F3,ospf,9,R3_R2,3R_ospf_F3_rep09_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep10,F3,ospf,10,PC1_R1,3R_ospf_F3_rep10_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep10,F3,ospf,10,R1_R2,3R_ospf_F3_rep10_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep10,F3,ospf,10,R1_R3,3R_ospf_F3_rep10_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ospf_F3_rep10,F3,ospf,10,R3_R2,3R_ospf_F3_rep10_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep01,F3,ripv2,1,PC1_R1,3R_ripv2_F3_rep01_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep01,F3,ripv2,1,R1_R2,3R_ripv2_F3_rep01_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep01,F3,ripv2,1,R1_R3,3R_ripv2_F3_rep01_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep01,F3,ripv2,1,R3_R2,3R_ripv2_F3_rep01_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep02,F3,ripv2,2,PC1_R1,3R_ripv2_F3_rep02_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep02,F3,ripv2,2,R1_R2,3R_ripv2_F3_rep02_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep02,F3,ripv2,2,R1_R3,3R_ripv2_F3_rep02_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep02,F3,ripv2,2,R3_R2,3R_ripv2_F3_rep02_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep03,F3,ripv2,3,PC1_R1,3R_ripv2_F3_rep03_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep03,F3,ripv2,3,R1_R2,3R_ripv2_F3_rep03_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep03,F3,ripv2,3,R1_R3,3R_ripv2_F3_rep03_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep03,F3,ripv2,3,R3_R2,3R_ripv2_F3_rep03_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep04,F3,ripv2,4,PC1_R1,3R_ripv2_F3_rep04_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep04,F3,ripv2,4,R1_R2,3R_ripv2_F3_rep04_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep04,F3,ripv2,4,R1_R3,3R_ripv2_F3_rep04_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep04,F3,ripv2,4,R3_R2,3R_ripv2_F3_rep04_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep05,F3,ripv2,5,PC1_R1,3R_ripv2_F3_rep05_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep05,F3,ripv2,5,R1_R2,3R_ripv2_F3_rep05_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep05,F3,ripv2,5,R1_R3,3R_ripv2_F3_rep05_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep05,F3,ripv2,5,R3_R2,3R_ripv2_F3_rep05_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep06,F3,ripv2,6,PC1_R1,3R_ripv2_F3_rep06_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep06,F3,ripv2,6,R1_R2,3R_ripv2_F3_rep06_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep06,F3,ripv2,6,R1_R3,3R_ripv2_F3_rep06_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep06,F3,ripv2,6,R3_R2,3R_ripv2_F3_rep06_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep07,F3,ripv2,7,PC1_R1,3R_ripv2_F3_rep07_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep07,F3,ripv2,7,R1_R2,3R_ripv2_F3_rep07_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep07,F3,ripv2,7,R1_R3,3R_ripv2_F3_rep07_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep07,F3,ripv2,7,R3_R2,3R_ripv2_F3_rep07_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep08,F3,ripv2,8,PC1_R1,3R_ripv2_F3_rep08_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep08,F3,ripv2,8,R1_R2,3R_ripv2_F3_rep08_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep08,F3,ripv2,8,R1_R3,3R_ripv2_F3_rep08_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep08,F3,ripv2,8,R3_R2,3R_ripv2_F3_rep08_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep09,F3,ripv2,9,PC1_R1,3R_ripv2_F3_rep09_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep09,F3,ripv2,9,R1_R2,3R_ripv2_F3_rep09_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep09,F3,ripv2,9,R1_R3,3R_ripv2_F3_rep09_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep09,F3,ripv2,9,R3_R2,3R_ripv2_F3_rep09_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep10,F3,ripv2,10,PC1_R1,3R_ripv2_F3_rep10_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep10,F3,ripv2,10,R1_R2,3R_ripv2_F3_rep10_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep10,F3,ripv2,10,R1_R3,3R_ripv2_F3_rep10_R1_R3.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_ripv2_F3_rep10,F3,ripv2,10,R3_R2,3R_ripv2_F3_rep10_R3_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F3_rep01,F3,static,1,PC1_R1,3R_static_F3_rep01_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F3_rep01,F3,static,1,R1_R2,3R_static_F3_rep01_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F3_rep01,F3,static,1,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F3_rep01,F3,static,1,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F3_rep02,F3,static,2,PC1_R1,3R_static_F3_rep02_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F3_rep02,F3,static,2,R1_R2,3R_static_F3_rep02_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F3_rep02,F3,static,2,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F3_rep02,F3,static,2,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F3_rep03,F3,static,3,PC1_R1,3R_static_F3_rep03_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F3_rep03,F3,static,3,R1_R2,3R_static_F3_rep03_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F3_rep03,F3,static,3,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F3_rep03,F3,static,3,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F3_rep04,F3,static,4,PC1_R1,3R_static_F3_rep04_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F3_rep04,F3,static,4,R1_R2,3R_static_F3_rep04_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F3_rep04,F3,static,4,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F3_rep04,F3,static,4,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F3_rep05,F3,static,5,PC1_R1,3R_static_F3_rep05_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F3_rep05,F3,static,5,R1_R2,3R_static_F3_rep05_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F3_rep05,F3,static,5,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F3_rep05,F3,static,5,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F3_rep06,F3,static,6,PC1_R1,3R_static_F3_rep06_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F3_rep06,F3,static,6,R1_R2,3R_static_F3_rep06_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F3_rep06,F3,static,6,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F3_rep06,F3,static,6,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F3_rep07,F3,static,7,PC1_R1,3R_static_F3_rep07_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F3_rep07,F3,static,7,R1_R2,3R_static_F3_rep07_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F3_rep07,F3,static,7,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F3_rep07,F3,static,7,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F3_rep08,F3,static,8,PC1_R1,3R_static_F3_rep08_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F3_rep08,F3,static,8,R1_R2,3R_static_F3_rep08_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F3_rep08,F3,static,8,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F3_rep08,F3,static,8,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F3_rep09,F3,static,9,PC1_R1,3R_static_F3_rep09_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F3_rep09,F3,static,9,R1_R2,3R_static_F3_rep09_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F3_rep09,F3,static,9,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F3_rep09,F3,static,9,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F3_rep10,F3,static,10,PC1_R1,3R_static_F3_rep10_PC1_R1.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F3_rep10,F3,static,10,R1_R2,3R_static_F3_rep10_R1_R2.pcap,VALID,PCAP kaydedildi ve dogrulandi
+3R_static_F3_rep10,F3,static,10,R1_R3,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)
+3R_static_F3_rep10,F3,static,10,R3_R2,DOWNLOAD_FAILED,MISSING_DOWNLOAD_FAILED,0-paket yedek/kullanilmayan hat (GNS3 DOWNLOAD_FAILED)

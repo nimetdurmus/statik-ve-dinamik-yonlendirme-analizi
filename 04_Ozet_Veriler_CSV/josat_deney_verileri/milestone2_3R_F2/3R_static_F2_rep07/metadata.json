@@ -1,0 +1,31 @@
+{
+  "run_id": "3R_static_F2_rep07",
+  "topology": "3R",
+  "protocol": "static",
+  "failure_type": "F2",
+  "repeat": 7,
+  "pre_window_s": 30.0,
+  "post_window_s": 240.0,
+  "phase_jitter_s": 13.58,
+  "ping_start_epoch": 1796797189.9823437,
+  "fault_info": {
+    "failure_type": "F2",
+    "R1": {
+      "start_epoch": 1796797220.3883696,
+      "end_epoch": 1796797221.4714735
+    },
+    "fault_epoch": 1796797220.3883696,
+    "fault_iso": "2026-12-09T06:20:20.388370+00:00",
+    "r1_eth1_after_fault": "Interface eth1 is down",
+    "r2_eth1_after_fault": "Interface eth1 is up, line protocol is up"
+  },
+  "fib_change_epoch": null,
+  "fib_convergence_s": null,
+  "fib_route_sample": null,
+  "captures": {
+    "PC1_R1": "3R_static_F2_rep07_PC1_R1.pcap",
+    "R1_R2": "3R_static_F2_rep07_R1_R2.pcap",
+    "R1_R3": "DOWNLOAD_FAILED",
+    "R3_R2": "DOWNLOAD_FAILED"
+  }
+}

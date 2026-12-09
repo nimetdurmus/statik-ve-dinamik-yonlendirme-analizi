@@ -1,0 +1,27 @@
+show running-config
+Building configuration...
+
+Current configuration:
+!
+[?1h=frr version 10.3
+frr defaults traditional
+hostname R3
+log syslog informational
+service integrated-vtysh-config
+!
+interface eth0
+ ip address 10.0.13.2/30
+exit
+!
+interface eth1
+ ip address 10.0.23.1/30
+exit
+!
+router ospf
+ ospf router-id 3.3.3.3
+ network 10.0.13.0/30 area 0
+ network 10.0.23.0/30 area 0
+exit
+!
+[K[?1l>end
+R3# 

@@ -1,0 +1,32 @@
+{
+  "run_id": "3R_ospf_F1_rep04",
+  "topology": "3R",
+  "protocol": "ospf",
+  "failure_type": "F1",
+  "repeat": 4,
+  "pre_window_s": 30.0,
+  "post_window_s": 60.0,
+  "phase_jitter_s": 14.94,
+  "ping_start_epoch": 1796673861.3760378,
+  "fault_info": {
+    "R1": {
+      "start_epoch": 1796673891.7730207,
+      "end_epoch": 1796673892.8565145
+    },
+    "R2": {
+      "start_epoch": 1796673891.7733815,
+      "end_epoch": 1796673892.8567777
+    },
+    "fault_epoch": 1796673891.7725136,
+    "fault_iso": "2026-12-07T20:04:51.772514+00:00"
+  },
+  "fib_change_epoch": 1796673892.8569238,
+  "fib_convergence_s": 1.0844,
+  "fib_route_sample": "show ip route 192.168.2.0/24\r\n\u001b[?1h\u001b=\rRouting entry for 192.168.2.0/24\r\n  Known via \"ospf\", distance 110, metric 30, best\r\n  Last update 00:00:01 ago\r\n  * 10.0.13.2, via eth2, weight 1\r\n\r\n\r\u001b[K\u001b[?1l\u001b>R1#",
+  "captures": {
+    "PC1_R1": "3R_ospf_F1_rep04_PC1_R1.pcap",
+    "R1_R2": "3R_ospf_F1_rep04_R1_R2.pcap",
+    "R1_R3": "3R_ospf_F1_rep04_R1_R3.pcap",
+    "R3_R2": "3R_ospf_F1_rep04_R3_R2.pcap"
+  }
+}

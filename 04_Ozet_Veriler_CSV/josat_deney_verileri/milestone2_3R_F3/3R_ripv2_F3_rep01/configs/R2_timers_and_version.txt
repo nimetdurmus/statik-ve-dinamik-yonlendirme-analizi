@@ -1,0 +1,8 @@
+[K-[Klog file: [Khh[Koo[Kww[K  [Kvv[Kee[Krr[Kss[Kii[Koo[Knn[K[KWarning: "how version" exists; Overwrite, Append, Don't log, or Quit? [24;1H[KOverwrite, Append, Don't log, or Quit? (Type "O", "A", "D" or "Q") [24;1H[KOverwrite, Append, Don't log, or Quit? (Type "O", "A", "D" or "Q") [24;1H[K[7mlines 1-23[27m[K[K[K[7mlines 1-23[27m[K[Kexit
+!
+[K[?1l>end
+R2# nterface brief
+% Unknown command: nterface brief
+R2# show ip rip status
+ripd is not running
+[?1h=[K[?1l>R2# 

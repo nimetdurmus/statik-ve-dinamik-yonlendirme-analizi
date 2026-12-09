@@ -1,0 +1,21 @@
+show version
+FRRouting 10.3 (R1) on Linux(7.0.0-44-generic).
+Copyright 1996-2005 Kunihiro Ishiguro, et al.
+configured with:
+    '--build=x86_64-linux-gnu' '--prefix=/usr' '--includedir=${prefix}/include' '--mandir=${prefix}/share/man' '--infodir=${prefix}/share/info' '--sysconfdir=/etc' '--localstatedir=/var' '--disable-option-checking' '--disable-silent-rules' '--libdir=${prefix}/lib/x86_64-linux-gnu' '--runstatedir=/run' '--disable-maintainer-mode' '--sbindir=/usr/lib/frr' '--with-vtysh-pager=/usr/bin/pager' '--libdir=/usr/lib/x86_64-linux-gnu/frr' '--with-moduledir=/usr/lib/x86_64-linux-gnu/frr/modules' '--disable-dependency-tracking' '--enable-rpki' '--enable-scripting' '--enable-pim6d' '--with-libpam' '--enable-doc' '--enable-doc-html' '--enable-snmp' '--enable-fpm' '--disable-protobuf' '--disable-zeromq' '--enable-ospfapi' '--enable-bgp-vnc' '--enable-multipath=256' '--enable-user=frr' '--enable-group=frr' '--enable-vty-group=frrvty' '--enable-configfile-mask=0640' '--enable-logfile-mask=0640' 'build_alias=x86_64-linux-gnu' 'LIBS= -latomic' 'PYTHON=python3'
+R1# show interface brief
+[?1h=Interface       Status  VRF             Addresses
+---------       ------  ---             ---------
+eth0            up      default         192.168.1.1/24
+                                        fe80::42:e7ff:fe95:7300/64
+eth1            down    default         10.0.12.1/30
+eth2            up      default         10.0.13.1/30
+                                        fe80::42:e7ff:fe95:7302/64
+eth3            up      default         fe80::42:e7ff:fe95:7303/64
+eth4            up      default         fe80::42:e7ff:fe95:7304/64
+eth5            up      default         fe80::42:e7ff:fe95:7305/64
+eth6            up      default         fe80::42:e7ff:fe95:7306/64
+eth7            up      default         fe80::42:e7ff:fe95:7307/64
+lo              up      default         
+
+[K[?1l>R1# 

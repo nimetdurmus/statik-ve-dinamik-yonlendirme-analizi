@@ -1,0 +1,32 @@
+{
+  "run_id": "3R_static_F1_rep10",
+  "topology": "3R",
+  "protocol": "static",
+  "failure_type": "F1",
+  "repeat": 10,
+  "pre_window_s": 30.0,
+  "post_window_s": 60.0,
+  "phase_jitter_s": 9.39,
+  "ping_start_epoch": 1796667516.5800734,
+  "fault_info": {
+    "R1": {
+      "start_epoch": 1796667546.9926994,
+      "end_epoch": 1796667548.0762532
+    },
+    "R2": {
+      "start_epoch": 1796667546.9932864,
+      "end_epoch": 1796667548.077163
+    },
+    "fault_epoch": 1796667546.9915257,
+    "fault_iso": "2026-12-07T18:19:06.991526+00:00"
+  },
+  "fib_change_epoch": null,
+  "fib_convergence_s": null,
+  "fib_route_sample": null,
+  "captures": {
+    "PC1_R1": "3R_static_F1_rep10_PC1_R1.pcap",
+    "R1_R2": "3R_static_F1_rep10_R1_R2.pcap",
+    "R1_R3": "DOWNLOAD_FAILED",
+    "R3_R2": "DOWNLOAD_FAILED"
+  }
+}
