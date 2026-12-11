@@ -132,7 +132,7 @@ for i, p in enumerate(PROTOS):
     offset = (i - 1.5) * width
     bars = ax.bar(x + offset, means, width, yerr=[err_lo, err_hi], capsize=3.5, label=PROTO_LABELS[p], color=COLORS[p], alpha=0.88, edgecolor="#1F2937", linewidth=0.6)
     for b, m, e_hi in zip(bars, means, err_hi):
-        lbl = f"%{m:.2f}" if m < 1.0 else f"%{m:.1f}"
+        lbl = f"%{m:.4f}" if m < 0.01 else (f"%{m:.2f}" if m < 1.0 else f"%{m:.1f}")
         ax.text(b.get_x() + b.get_width() / 2, m + e_hi + 2.2, lbl, ha="center", va="bottom", fontsize=7.8, fontweight="bold")
 
 ax.set_xticks(x)
