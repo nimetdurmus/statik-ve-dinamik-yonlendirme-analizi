@@ -24,7 +24,7 @@ Bu depo, **Nimet Durmuş** (İstanbul Esenyurt Üniversitesi, Bilgisayar Mühend
 
 ## Klasör Yapısı
 
-- `01_Makale_ve_Rapor/` — `josat_makale_nimet.pdf`, `.docx`, `.tex` ve `duzeltme_raporu_3_nimet.pdf`
+- `01_Makale/` — `josat_makale_nimet.pdf`, `.docx`
 - `02_Grafikler/` — 300 DPI makale grafikleri (`fig1`–`fig5`)
 - `03_Kodlar_ve_Dokumantasyon/` — `josat_runner.py`, `josat_analyze.py`, `make_josat_plots.py`, `recompute_feedback03.py`, `verify_and_update_f3.py`
 - `04_Ozet_Veriler_CSV/` — `pcap_manifest.csv`, `josat_120_summary_runs.csv`, `josat_120_stats_summary.csv` ve deney klasörleri (`configs/`, `metadata.json`, `packets_pc1_r1.csv`)
